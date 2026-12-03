@@ -1,0 +1,11 @@
+date: '2026-12-02'
+time: '20:00'
+duration: 75
+theme: 'От чайника к игре: два условия выхода из while'
+playlist: []
+buffer: 75
+completed: []
+homework:
+  due: '2026-12-06'
+  items:
+  - homework/python-09-guess-number
