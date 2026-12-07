@@ -1,0 +1,11 @@
+date: '2026-12-06'
+time: '20:00'
+duration: 75
+theme: 'Python: списки и цикл for'
+playlist: []
+buffer: 75
+completed: []
+homework:
+  due: '2026-12-09'
+  items:
+  - homework/python-10-list-for
